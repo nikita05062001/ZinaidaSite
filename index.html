@@ -15,6 +15,10 @@
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
     />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"
+    />
   </head>
 
   <body>
@@ -52,7 +56,7 @@
     <section class="about" id="about">
       <div class="about-content">
         <div class="about-content-left">
-          <h2>Юрист-правозащитник Зинаида Попович Вадимовна</h2>
+          <h2>Юрист-правозащитник Попович Зинаида Вадимовна</h2>
           <div class="about-content-left-img">
             <img src="./src/img/avatar.jpg" alt="???" />
           </div>
@@ -93,7 +97,7 @@
                 <p>ФИО</p>
               </div>
               <div class="about-info-right-item-right-content">
-                <p>Зинаида Попович Вадимовна</p>
+                <p>Попович Зинаида Вадимовна</p>
               </div>
               <div class="about-info-right-item-right-title">
                 <p>ОБРАЗОВАНИЕ</p>
@@ -118,7 +122,7 @@
               </div>
               <div class="about-info-right-item-right-content">
                 <p>
-                  Попович Зинаида Вадимовна — юрист с более чем 8-летним опытом
+                  Попович Зинаида Вадимовна — юрист с более чем 10-летним опытом
                   и статусом индивидуального предпринимателя. Она
                   специализируется на судебном представительстве во всех
                   инстанциях, претензионно-исковой работе и защите прав
@@ -271,26 +275,51 @@
             </p>
           </div>
           <div class="diplomas-content-right-gallery">
-            <div class="swiper">
-              <!-- Additional required wrapper -->
+            <div class="swiper mySwiper">
               <div class="swiper-wrapper">
-                <!-- Slides -->
                 <div class="swiper-slide">
-                  <img src="./src/img/Дипломы/1.jpg" alt="" />
+                  <a
+                    href="./src/img/Дипломы/1.jpg"
+                    data-fancybox="diplomas"
+                    data-caption="Диплом 1"
+                  >
+                    <img src="./src/img/Дипломы/1.jpg" alt="Диплом" />
+                  </a>
                 </div>
+
                 <div class="swiper-slide">
-                  <img src="./src/img/Дипломы/2.jpg" alt="" />
+                  <a
+                    href="./src/img/Дипломы/2.jpg"
+                    data-fancybox="diplomas"
+                    data-caption="Диплом 2"
+                  >
+                    <img src="./src/img/Дипломы/2.jpg" alt="Диплом" />
+                  </a>
                 </div>
+
                 <div class="swiper-slide">
-                  <img src="./src/img/Дипломы/3.jpg" alt="" />
+                  <a
+                    href="./src/img/Дипломы/3.jpg"
+                    data-fancybox="diplomas"
+                    data-caption="Диплом 3"
+                  >
+                    <img src="./src/img/Дипломы/3.jpg" alt="Диплом" />
+                  </a>
                 </div>
+
                 <div class="swiper-slide">
-                  <img src="./src/img/Дипломы/4.jpg" alt="" />
+                  <a
+                    href="./src/img/Дипломы/4.jpg"
+                    data-fancybox="diplomas"
+                    data-caption="Диплом 4"
+                  >
+                    <img src="./src/img/Дипломы/4.jpg" alt="Диплом" />
+                  </a>
                 </div>
               </div>
-              <!-- If we need navigation buttons -->
-              <div class="swiper-button-prev"></div>
+
               <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
             </div>
           </div>
           <div class="diplomas-content-right-bottom">
@@ -393,20 +422,20 @@
           <div class="contacts-content-right-title">
             <p>КОНТАКТНАЯ ИНФОРМАЦИЯ</p>
           </div>
-          <div class="contacts-content-right-description">
+          <!-- <div class="contacts-content-right-description">
             <p>Офис находится в Омске, работаю по всей России</p>
-          </div>
+          </div> -->
           <div class="contacts-content-right-block">
             <div class="contacts-content-right-block-left">
               <div class="contacts-content-right-block-left-item">
-                <div class="contacts-content-right-block-left-item-title">
+                <!-- <div class="contacts-content-right-block-left-item-title">
                   <p>Адрес</p>
                 </div>
                 <div class="contacts-content-right-block-left-item-description">
                   <address>
                     г. Омск, ул. Карла Маркса просп., 4, 219 офис; 2 этаж
                   </address>
-                </div>
+                </div> -->
               </div>
               <div class="contacts-content-right-block-left-item">
                 <div class="contacts-content-right-block-left-item-title">
@@ -414,6 +443,10 @@
                 </div>
                 <div class="contacts-content-right-block-left-item-description">
                   <a href="tel:+77018264821">+7 701 826 4821</a>
+                  <a>-KZ</a>
+                  <br />
+                  <a href="tel:+79139628911">+7 913 962 8911</a>
+                  <a>-RU</a>
                 </div>
               </div>
               <div class="contacts-content-right-block-left-item">
@@ -426,11 +459,21 @@
               </div>
             </div>
             <div class="contacts-content-right-block-right">
-              <a
+              <div class="contacts-content-right-block-right-item">
+                <div class="contacts-content-right-block-right-item-title">
+                  <p>Социальные сети</p>
+                </div>
+                <div
+                  class="contacts-content-right-block-right-item-description"
+                >
+                  Вконтакте
+                </div>
+              </div>
+              <!-- <a
                 target="_blank"
                 href="https://yandex.kz/maps/66/omsk/?from=&ll=73.379605%2C54.980368&mode=routes&rtext=~54.980503%2C73.379612&rtt=auto&ruri=~ymapsbm1%3A%2F%2Fgeo%3Fdata%3DCgg1NzE0MjAyNhJD0KDQvtGB0YHQuNGPLCDQntC80YHQuiwg0L_RgNC-0YHQv9C10LrRgiDQmtCw0YDQu9CwINCc0LDRgNC60YHQsCwgNCIKDV3CkkIVCOxbQg%2C%2C&z=18.4"
                 ><img src="./src/img/Карта.jpg"
-              /></a>
+              /></a> -->
             </div>
           </div>
         </div>
@@ -439,7 +482,7 @@
     <footer>
       <div class="footer-content">
         <ul class="footer-content-ul">
-          <li>Адвокат Попович З.Д.</li>
+          <li>Юрист-правозащитник Попович З.Д.</li>
           <li>
             <ul>
               <li>Реквизиты</li>
@@ -466,7 +509,8 @@
                   >WhatsApp</a
                 >
               </li>
-              <li>+7 701 826 4821</li>
+              <li><a href="tel:+77018264821">+7 701 826 4821 -KZ</a></li>
+              <li><a href="tel:+79139628911">+7 913 962 8911 -RU</a></li>
               <li>zinulj82@mail.ru</li>
             </ul>
           </li>
@@ -479,5 +523,6 @@
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script type="module" src="/src/main.js"></script>
     <script type="module" src="/src/mobileNav.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
   </body>
 </html>
