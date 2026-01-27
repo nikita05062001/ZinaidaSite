@@ -365,8 +365,15 @@ header {
           }
         }
         &-right {
-          p {
+          display: flex;
+          align-items: center;
+          a {
             color: #818181;
+            cursor: pointer;
+          }
+          img {
+            margin-left: 15px;
+            width: 40px;
           }
         }
       }
@@ -896,6 +903,30 @@ footer {
           &-right {
             text-align: end;
             width: 50%;
+          }
+        }
+      }
+    }
+  }
+}
+@media (max-width: 400px) {
+  .services {
+    &-content {
+      &-right {
+        &-item {
+          align-items: center;
+          p {
+            font-size: 14px;
+          }
+          a {
+            font-size: 14px;
+          }
+          &-right {
+            display: block;
+            text-align: center;
+          }
+          img {
+            margin: 0 auto;
           }
         }
       }
